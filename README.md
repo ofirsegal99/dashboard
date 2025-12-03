@@ -30,7 +30,7 @@ The dev server runs at `http://localhost:5173`.
 - **State shape:** `usersSlice` keeps normalized entities + async sub-states (`selected`, `activity`). Optimistic updates stash backups keyed by id. `filtersSlice` owns small UI state so that hooks/components stay tiny.
 - **Hooks & selectors:** `useUsers` centralizes filtering, pagination math, and memoized data so views remain declarative.
 - **Async boundaries:** Every async thunk handles rejection with friendly messages; components render `ErrorState` + retry affordances.
-- **Styling:** Tailwind design tokens live in `src/index.css`, ensuring light/dark readiness. Components adopt shadcn conventions for cohesion with prior Reeco/TSG work.
+- **Styling:** Tailwind design tokens live in `src/index.css`, ensuring light/dark readiness. Components adopt shadcn conventions for cohesion.
 - **Testing focus:** Reducer-level tests validate critical UX contracts (page reset + optimistic rollback) without heavy component rendering.
 
 ### Running the Assignment
@@ -38,3 +38,4 @@ The dev server runs at `http://localhost:5173`.
 2. `npm run dev`
 3. Open the dashboard, search/filter users, drill into details, and edit profiles to observe optimistic UI + rollback when the mock API randomly fails.
 
+# dashboard
