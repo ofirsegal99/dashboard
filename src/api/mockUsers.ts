@@ -4,7 +4,7 @@ const baseUsers: UserDetails[] = [
   {
     id: 'USR-1001',
     name: 'Amelia Stone',
-    email: 'amelia.stone@stargo.co',
+    email: 'amelia.stone@gmail.com',
     status: 'active',
     role: 'VP Operations',
     location: 'New York, USA',
@@ -19,7 +19,7 @@ const baseUsers: UserDetails[] = [
   {
     id: 'USR-1002',
     name: 'Marco Chen',
-    email: 'marco.chen@stargo.co',
+    email: 'marco.chen@gmail.com',
     status: 'active',
     role: 'Senior Data Analyst',
     location: 'Tel Aviv, Israel',
@@ -34,7 +34,7 @@ const baseUsers: UserDetails[] = [
   {
     id: 'USR-1003',
     name: 'Nia Patel',
-    email: 'nia.patel@stargo.co',
+    email: 'nia.patel@gmail.com',
     status: 'invited',
     role: 'CX Strategist',
     location: 'London, UK',
@@ -49,7 +49,7 @@ const baseUsers: UserDetails[] = [
   {
     id: 'USR-1004',
     name: 'Omar Rami',
-    email: 'omar.rami@stargo.co',
+    email: 'omar.rami@gmail.com',
     status: 'suspended',
     role: 'Marketplace Manager',
     location: 'Dubai, UAE',
@@ -64,7 +64,7 @@ const baseUsers: UserDetails[] = [
   {
     id: 'USR-1005',
     name: 'Sienna Park',
-    email: 'sienna.park@stargo.co',
+    email: 'sienna.park@gmail.com',
     status: 'active',
     role: 'Design Systems Lead',
     location: 'Seoul, South Korea',
@@ -73,13 +73,13 @@ const baseUsers: UserDetails[] = [
     phone: '+82 10-5555-4467',
     teams: ['Product Design'],
     createdAt: '2021-08-19T11:20:00Z',
-    bio: 'Owns Reeco’s design language and accessibility governance.',
+    bio: 'Owns Gmail’s design language and accessibility governance.',
     directReports: 3,
   },
   {
     id: 'USR-1006',
     name: 'Theo Gabriel',
-    email: 'theo.gabriel@stargo.co',
+    email: 'theo.gabriel@gmail.com',
     status: 'invited',
     role: 'Finance Partner',
     location: 'Austin, USA',
@@ -126,7 +126,7 @@ const baseUsers: UserDetails[] = [
     return {
       id: `USR-${userNum}`,
       name: names[i % names.length],
-      email: `${names[i % names.length].toLowerCase().replace(' ', '.')}@stargo.co`,
+      email: `${names[i % names.length].toLowerCase().replace(' ', '.')}@gmail.com`,
       status: statuses[i % statuses.length],
       role: exampleRoles[i % exampleRoles.length],
       location: locations[i % locations.length],

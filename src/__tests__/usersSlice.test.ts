@@ -4,7 +4,7 @@ import type { UserSummary } from '@/types/user'
 const baseUser: UserSummary = {
   id: 'USR-TEST',
   name: 'Test User',
-  email: 'test@reeco.io',
+  email: 'test@gmail.com',
   status: 'active',
   role: 'Ops',
   location: 'Remote',
